@@ -1,0 +1,6 @@
+# Python do projeto
+.venv/
+# Senha do banco
+.env
+# Cache do Python
+__pycache__/
